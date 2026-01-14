@@ -9,6 +9,8 @@ TrueTone is a Chrome extension that provides a **visual analysis of the level of
 
 The extension works **entirely locally in the user’s browser** and does **not collect, store, transmit, or share any personal data**.
 
+TrueTone **does not identify users and does not attempt to determine the identity of any LinkedIn user**.
+
 ---
 
 ## Data Collection
@@ -17,12 +19,13 @@ TrueTone **does not collect any data**.
 
 Specifically:
 
-* No personal information is collected
-* No browsing data is collected
-* No LinkedIn account data is collected
-* No messages, posts, or comments are transmitted
-* No analytics, tracking, or logging is performed
-* No data is sent to external servers
+- No personal information is collected
+- No browsing data is collected
+- No LinkedIn account data is collected
+- No messages, posts, or comments are transmitted
+- No analytics, tracking, or logging is performed
+- No data is sent to external servers
+
 
 ---
 
@@ -79,7 +82,7 @@ For any questions regarding this privacy policy, you may contact:
 **Developer:** Imene Ikhlef Yahiaoui
 
 
-**portfolio :** :https://www.imeneyahiaoui.com/
+**portfolio :** https://www.imeneyahiaoui.com/
 
 
 **Email:** [ikhlefyahiaoui.imene@gmail.com](mailto:ikhlefyahiaoui.imene@gmail.com)
